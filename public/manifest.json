@@ -5,8 +5,16 @@
     "width": 3,
     "height": 3
   },
-  "mapping": [],
+  "mapping": [
+     {
+      "dataSetId": "9255cde1-365a-41a8-aa84-d6d7856a3532",
+      "alias": "Retention_data",
+      "fields": []
+    }
+  ],
   "collections": [],
   "workflowMapping": [],
-  "packagesMapping": []
+  "packagesMapping": [],
+   "id":"1096ce85-1444-4efa-ad72-c7ae5b59edc5",
+  "proxyId":"148d2a90-5418-490b-8746-bf6045843fda"
 }
